@@ -1,0 +1,114 @@
+
+.todo-bg-container{
+     background-color: #f9fbfe;
+     height:100vh;
+}
+.todos-heading{
+   font-weight:500;
+   font-family:'Roboto';
+   font-size:46px;
+   margin-top:20px;
+   margin-bottom: 20px;
+   text-align:center;
+}
+.create-task-heading{
+    font-family:'Roboto';
+    font-size:32px;
+    font-weight:700;
+}
+.create-task-heading-subpart{
+     font-family:'Roboto';
+    font-size:32px;
+    font-weight:500;
+}
+.my-task-heading{
+  font-family:'Roboto';
+    font-size:32px;
+    font-weight:700;
+}
+.my-task-heading-subpart{
+     font-family:'Roboto';
+    font-size:32px;
+    font-weight:500;
+}
+.btn-add{ color: white;
+  background-color: #4c63b6;
+  font-family: "Roboto";
+  font-size: 18px;
+  border-width: 0px;
+  border-radius: 4px;
+  margin-top: 20px;
+  margin-bottom: 50px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-right: 20px;
+  padding-left: 20px;
+  }  
+  .btn-save{
+    background-color: #4c63b6;
+    font-family:'Roboto';
+    font-size:18px;
+    border-width:0px;
+    border-radius:4px;
+    margin-top:20px;
+    margin-bottom:50px;
+    padding-top:5px;
+    padding-bottom:5px;
+    padding-left:20px;
+    padding-right:20px;
+    color:white;
+  }
+  .todo-user-input{
+    width:100%;
+    background-color:white;
+    border: 1px #e4e7eb solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 15px;
+  }
+  .todo-items-container {
+  margin: 0px;
+  padding: 0px;
+}
+  .todo-item-container{
+    margin-top:15px;
+  }
+  .checkbox-input {
+  width: 20px;
+  height: 20px;
+  margin-top: 12px;
+  margin-right: 12px;
+}
+.label-container{
+  background-color:#e6f6ff;
+  width:100%;
+  border-color:#096f92;
+  border-style:solid;
+  border-radius:4px;
+  border-width:5px;
+  border-top:none;
+  border-bottom:none;
+  border-right:none;
+}
+.checkbox-label{
+  font-family: "Roboto";
+  font-size: 16px;
+  font-weight:400;
+  margin: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 5px;
+  width:82%;
+}
+.delete-icon-container{
+  text-align:right;
+  width:18%;
+}
+.delete-icon{
+  margin:15px;
+}
+.checked{
+  text-decoration : line-through;
+}
